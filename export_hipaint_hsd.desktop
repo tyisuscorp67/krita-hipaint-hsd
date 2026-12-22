@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=export_hipaint_hsd
+X-Python-2-Compatible=false
+Name=HiPaint (.hsd) Import/Export
+Comment=Export and import HiPaint .hsd projects with intact layers, folders, and blend modes
